@@ -5,7 +5,7 @@ from datetime import datetime
 import threading
 import time
 
-BOT_TOKEN = '8144392743:AAF0qG5TnvlhYcGZdlz7f3rwLpMBw3rXvqQ'
+BOT_TOKEN = '7639912947:AAFvRV27Vh9bTPCXeWvFQrxVscy55SHYPPs'
 ADMIN_CHAT_ID = '-1003801941606'
 PORT = 3000
 
